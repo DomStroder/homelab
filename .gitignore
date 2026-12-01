@@ -1,0 +1,28 @@
+# Staging notes, never published
+SCAN_REPORT.md
+OPEN_QUESTIONS.md
+redaction_check.py
+
+# Secrets and local config, never published
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.kdbx
+id_rsa*
+id_ed25519*
+secrets/
+
+# Editor and OS noise
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Photos: add each one on purpose after the labels, screens and metadata are checked
+photos/*
+!photos/.gitkeep
