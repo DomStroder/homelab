@@ -32,7 +32,7 @@ Loss of power to the host at 07:31 (inferred, see above).
 - The host's boot history (`last -x`) showed four earlier boots that also ended in "crash" (June 23, June 30, and two on August 14). Unclean stops were a pattern, not a one-off.
 - No UPS.
 - The BIOS was not yet set to power the host back on after a power loss. That became a follow-up item.
-- All alerting ran on the host that lost power.
+- The push alerts, the daily digest and the watchdog all ran on the host that lost power. The outside uptime monitor recorded the outage but sent no alert, and the reason was never found.
 - The business site's container came up "running" with a dead virtual network interface: it had an address but could not reach the gateway, so its tunnel connector timed out on DNS. Why the interface came up dead was not determined.
 - The watchdog mapped every public URL to the backend container's tunnel, so a failure on the business site restarted the wrong tunnel.
 
@@ -60,7 +60,7 @@ Later finding: that gateway check used a single ping, which turned out to cause 
 | Watchdog restarts the tunnel in the right container | Fix | Done 2026-09-05 |
 | Watchdog reboots a container that is running with no network | Detect and fix | Done 2026-09-05, tightened 2026-11-05 |
 | BIOS set to power on after AC power loss | Prevent | Done 2026-11-10, in the maintenance sitting that rebooted through the BIOS for this setting. The value was not read back from the host afterwards; a cord-pull test the same night showed the host powering back on by itself. |
-| An alert from outside the host when the host itself is down | Detect | Partly done: Cloudflare tunnel health alert added 2026-11-11. Outside uptime check still open as of 2026-11-12. |
+| An alert from outside the host when the host itself is down | Detect | Partly done: the outside uptime monitor's email alert was proven with a test on 2026-10-05, and a Cloudflare tunnel health alert was added 2026-11-11. Still open as of 2026-11-12: an outside check that reads the standby copy's header, because the standby copy added after the [fiber outage](2026-11-11-fiber-outage.md) answers with HTTP 200 while the host is unreachable. |
 | UPS | Prevent | Open |
 
 ## Lessons learned

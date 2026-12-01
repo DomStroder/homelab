@@ -9,7 +9,7 @@
 
 ## Summary
 
-An upstream fiber cut at the internet provider took the home connection down for about 4 hours 51 minutes. Every website served from the home server went offline at the same moment. The server and every container stayed up the whole time. The outside uptime monitor emailed a Down alert for both sites within 2 minutes. The alerts that run on the home server went silent, because they sat behind the same connection. The same evening, both business websites got an offsite standby copy that answers visitors when the home connection is down. The next morning the watchdog gained an internet (WAN) check so it no longer restarts tunnels during an upstream outage.
+An upstream fiber cut at the internet provider took the home connection down for about 4 hours 51 minutes. Every website served from the home server went offline at the same moment. The server and every container stayed up the whole time. The outside uptime monitor emailed a Down alert for both sites it watches, the business site and the C&D Lift site, within 2 minutes. The alerts that run on the home server went silent, because they sat behind the same connection. The same evening, both of those sites got an offsite standby copy that answers visitors when the home connection is down. The next morning the watchdog gained an internet (WAN) check so it no longer restarts tunnels during an upstream outage.
 
 ## Impact
 
@@ -23,7 +23,7 @@ An upstream fiber cut on the provider's side. Power stayed on. Every self-hosted
 
 ## Trigger
 
-The fiber cut at 10:42. All three tunnel connectors on the server logged "no recent network activity" within one second of each other.
+The fiber cut at 10:42. All four tunnel connectors on the server (three sites and the backend) logged "no recent network activity" within one second of each other.
 
 ## Contributing factors
 
@@ -43,7 +43,7 @@ The fiber cut at 10:42. All three tunnel connectors on the server logged "no rec
 ## Resolution and recovery
 
 - Service came back on its own when the line returned: tunnels re-registered at 15:33, the tunnel health alert mailed "Healthy" at 15:34, and the watchdog saw HTTP 200 at 15:38.
-- Same evening, a standby copy went live on Cloudflare's edge for both business sites. For GET and HEAD requests it serves a stored copy of the site when the origin returns 502, 503, 504, 520 to 527 or 530, throws an error, or sends no headers within 8 seconds. Form posts always go to the origin.
+- Same evening, a standby copy went live on Cloudflare's edge for the business site and the C&D Lift site. For GET and HEAD requests it serves a stored copy of the site when the origin returns 502, 503, 504, 520 to 527 or 530, throws an error, or sends no headers within 8 seconds. Form posts always go to the origin.
 - Standby checks before going live: 75 of 75 local tests passed, and the stored copy matched the live site file for file (128 of 128).
 - Real failover test on the business site: its tunnel was stopped on purpose, the copy answered on the first check, and the origin was serving again 3 seconds after the tunnel was started. The tunnel alert fired Down, then Healthy.
 - The client was told at 18:47 that the site now has an automatic backup copy.
@@ -88,7 +88,7 @@ Where luck helped:
 
 | Time | Event |
 | --- | --- |
-| 10:42 | All three tunnel connectors log "no recent network activity" within one second. Internet down. |
+| 10:42 | All four tunnel connectors log "no recent network activity" within one second. Internet down. |
 | 10:43 | Outside uptime monitor emails Down for the business site. |
 | 10:44 | Outside uptime monitor emails Down for the C&D Lift site. |
 | 10:46 | In-house uptime monitor shows all 5 of its monitors down. |
