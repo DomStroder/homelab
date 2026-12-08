@@ -2,7 +2,7 @@
 
 One mini PC running Proxmox hosts client websites, internal tools and home services; this repo is its system map, runbooks, postmortems and decision records.
 
-Dominic Stroder, Oklahoma City. Working toward help desk, desktop support and data center roles; studying for CompTIA A+. Last updated 2026-11-30.
+Dominic Stroder, Oklahoma City. Working toward help desk, desktop support and data center roles; studying for CompTIA A+. Last updated 2026-12-08.
 
 ## At a glance (checked 2026-11-30)
 
