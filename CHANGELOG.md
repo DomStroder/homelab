@@ -60,8 +60,8 @@ Dated milestones, newest first. Times are Central.
 ## 2026-03
 
 - 2026-03-26: Network work log written: Pi-hole running DHCP and DNS for the home network. The C&D Lift site, the first client site, live through a temporary Cloudflare tunnel address.
-- 2026-03-16: Everything moved over to the mini PC.
-- 2026-03-13: Proxmox VE running.
+- 2026-03-15: Everything moved over to the mini PC.
+- 2026-03-12: Proxmox VE running.
 - 2026-03-11: First build on the mini PC.
 - 2026-03-10: Mini PC arrived.
 - 2026-03-07: Ordered a Minisforum NAB6 Lite mini PC (Intel i5-12600H, 16 threads) and an external drive for backups.

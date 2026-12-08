@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| Date | Ordered 2026-03-07; Proxmox running 2026-03-13; fully moved over 2026-03-16 |
+| Date | Ordered 2026-03-07; Proxmox running 2026-03-12; fully moved over 2026-03-15 |
 | Status | Current |
 
 ## Context
@@ -27,4 +27,4 @@ A Minisforum NAB6 Lite mini PC (Intel i5-12600H, 12 cores and 16 threads, 1 TB N
 
 ## Timeline
 
-Ordered 2026-03-07, arrived 2026-03-10, first build 2026-03-11, Proxmox running 2026-03-13, everything moved over by 2026-03-16.
+Ordered 2026-03-07, arrived 2026-03-10, first build 2026-03-11, Proxmox running 2026-03-12, everything moved over by 2026-03-15.
