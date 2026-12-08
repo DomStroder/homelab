@@ -26,3 +26,6 @@ desktop.ini
 # Photos: add each one on purpose after the labels, screens and metadata are checked
 photos/*
 !photos/.gitkeep
+
+# Python cache from the local checks
+__pycache__/
