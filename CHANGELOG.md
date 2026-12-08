@@ -2,6 +2,11 @@
 
 Dated milestones, newest first. Times are Central.
 
+## 2026-12
+
+- 2026-12-07: The monthly window now checks the VPN's firewall rules after each container update and restarts the VPN service once if they are gone. [Postmortem](docs/incidents/2026-12-06-vpn-rules-wiped.md)
+- 2026-12-06: The monthly window's firewall package upgrade in the VPN container cleared the VPN's rules; remote access was down about 9 hours 43 minutes until the VPN service was restarted, snapshot first.
+
 ## 2026-11
 
 - 2026-11-28: Weekly restore drill passed on the C&D Lift site (7 of 7 pages, 30 seconds).

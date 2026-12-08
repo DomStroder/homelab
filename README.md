@@ -26,7 +26,7 @@ Also: [system map](docs/system-map.md), [all runbooks](docs/runbooks/), [all inc
 
 | Duty (help desk, data center) | Where it shows |
 | --- | --- |
-| Troubleshooting hardware, power and network faults to root cause | [Incidents](docs/incidents/): five postmortems |
+| Troubleshooting hardware, power and network faults to root cause | [Incidents](docs/incidents/): six postmortems |
 | Procedures: backup and verified restore, patching, new sites | [Runbooks](docs/runbooks/) |
 | Monitoring, alert response and keeping users informed | [Sites down](docs/runbooks/sites-down.md), [watchdog](docs/decisions/0007-watchdog.md), [fiber outage](docs/incidents/2026-11-11-fiber-outage.md) |
 | Networking and access: DNS, VPN, tunnels, key-only SSH, two-step login | [System map](docs/system-map.md), [tunnel decision](docs/decisions/0005-cloudflare-tunnel.md) |
