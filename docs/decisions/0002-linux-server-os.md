@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| Date | Early March 2026 |
+| Date | By January 2026 |
 | Status | Evolved: the host now runs Proxmox, and the containers run Ubuntu or Debian |
 
 ## Context

@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| Date | Early March 2026 |
+| Date | January to March 2026 |
 | Status | Replaced by [0003](0003-mini-pc-proxmox.md) |
 
 ## Context
@@ -11,7 +11,7 @@ I wanted to block ads and tracking for the whole house with Pi-hole, and Pi-hole
 
 ## Decision
 
-Turn the laptop into a server: Ubuntu Server, with CasaOS on top to manage the apps. Pi-hole first, installed at about 3 AM so nobody's internet went down while I worked. Then a Minecraft server through Crafty Controller, then Jellyfin for media.
+Turn the laptop into a server: Ubuntu Server, with CasaOS on top to manage the apps. Pi-hole first, installed overnight while nobody was online, so nobody's internet went down while I worked. Then a Minecraft server through Crafty Controller, then Jellyfin for media.
 
 ## Options weighed
 

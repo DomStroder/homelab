@@ -65,4 +65,8 @@ Dated milestones, newest first. Times are Central.
 - 2026-03-11: First build on the mini PC.
 - 2026-03-10: Mini PC arrived.
 - 2026-03-07: Ordered a Minisforum NAB6 Lite mini PC (Intel i5-12600H, 16 threads) and an external drive for backups.
-- Early March: First server on an old laptop: Ubuntu Server and CasaOS, then Pi-hole, a Minecraft server through Crafty Controller, and Jellyfin. Memory errors traced to a software misreport, not the RAM. [Decision 0001](docs/decisions/0001-first-server-laptop-casaos.md)
+- Early March: CasaOS on the old laptop, then Pi-hole (2026-03-07), a Minecraft server through Crafty Controller, and Jellyfin. Memory errors traced to a software misreport, not the RAM. [Decision 0001](docs/decisions/0001-first-server-laptop-casaos.md)
+
+## 2026-01
+
+- By 2026-01-24: Ubuntu Server on the laptop running a Minecraft server, port forwarded on the router.
