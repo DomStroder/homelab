@@ -7,7 +7,7 @@ Dominic Stroder, Oklahoma City. Working toward help desk, desktop support and da
 ## At a glance (checked 2026-12-08)
 
 - **13 Linux containers on one Proxmox mini PC** with a 1 TB NVMe drive. Each service runs in its own container.
-- **No router port open for any website** (router checked 2026-11-30). Each site goes out through its own Cloudflare tunnel.
+- **No router port open for any website.** Each site goes out through its own Cloudflare tunnel.
 - **Nightly backups, three copies:** on the host, on an external drive, and encrypted offsite for 30 nights.
 - **Restore drills:** every Saturday I restore one of three sites from last night's backup and test it (last pass 2026-12-05). I also run a monthly restore drill on my password vault (last pass 2026-12-05).
 - **A watchdog** checks every 5 minutes and restarts stopped containers and services on its own. The host gets a **monthly patch window**.
